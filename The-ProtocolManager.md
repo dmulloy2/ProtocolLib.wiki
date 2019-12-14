@@ -15,9 +15,11 @@ public void onEnable() {
 
 The main methods you will be working with in the ProtocolManager are:
 * `addPacketListener(PacketListener)`
-  * Tells ProtocolLib to listen for a given set of packets. See
+  * Tells ProtocolLib to listen for a given set of packets. See [that wiki page](https://github.com/dmulloy2/ProtocolLib/wiki/Packet-listeners-and-adapters) for more info.
 * `createPacket(PacketType)`
+  * Creates a packet of a given type, that you can then...
 * `sendServerPacket(Player, PacketContainer)`
+  * Send a packet to a player
 
 ***
 
