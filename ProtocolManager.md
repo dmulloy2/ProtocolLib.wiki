@@ -27,4 +27,4 @@ More advanced methods can be found in the JavaDocs:
 * [ProtocolManager JavaDoc](https://ci.dmulloy2.net/job/ProtocolLib/javadoc/com/comphenix/protocol/ProtocolManager.html)
 * [PacketStream JavaDoc](https://ci.dmulloy2.net/job/ProtocolLib/javadoc/com/comphenix/protocol/PacketStream.html) (PacketStream is the [superclass](https://www.geeksforgeeks.org/inheritance-in-java/) of ProtocolManager) 
 
-## [Next Page](https://github.com/dmulloy2/ProtocolLib/wiki/Packet-listeners-and-adapters)
+### [Next Page](https://github.com/dmulloy2/ProtocolLib/wiki/Packet-listeners-and-adapters)
