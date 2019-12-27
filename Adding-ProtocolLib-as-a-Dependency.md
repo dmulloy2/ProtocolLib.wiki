@@ -9,7 +9,6 @@ Maven and Gradle _should_ download the JavaDocs. If not, you can find them here:
     <id>dmulloy2-repo</id>
     <url>https://repo.dmulloy2.net/nexus/repository/public/</url>
   </repository>
-  ...
 </repositories>
 
 <dependencies>
