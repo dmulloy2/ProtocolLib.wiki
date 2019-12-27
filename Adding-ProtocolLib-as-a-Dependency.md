@@ -31,4 +31,4 @@ dependencies {
 }
 ```
 
-##
+## [Next Page](https://github.com/dmulloy2/ProtocolLib/wiki/ProtocolManager)
