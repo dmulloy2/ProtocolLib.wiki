@@ -15,7 +15,7 @@ Maven and Gradle _should_ download the JavaDocs. If not, you can find them here:
   <dependency>
     <groupId>com.comphenix.protocol</groupId>
     <artifactId>ProtocolLib</artifactId>
-    <version>4.5.0</version>
+    <version>4.7.0-SNAPSHOT</version>
   </dependency>
 </dependencies>
 ```
@@ -27,7 +27,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly group: "com.comphenix.protocol", name: "ProtocolLib", version: "4.5.0";
+    compileOnly group: "com.comphenix.protocol", name: "ProtocolLib", version: "4.7.0-SNAPSHOT";
 }
 ```
 
