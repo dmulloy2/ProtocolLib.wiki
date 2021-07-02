@@ -25,7 +25,7 @@ You can find a list of all packets in the [JavaDocs](https://ci.dmulloy2.net/job
 ## PacketContainer
 PacketContainer is how plugins can modify packets with ProtocolLib. It contains accessors for every type of field present in Minecraft packets. In this example, `packet.getStrings()` returns a modifier for each String field in the chat packet.
 
-You can read more about PacketContainers on the wiki page: [insert]
+You can read more about PacketContainers on the wiki page: [PacketContainer](https://github.com/dmulloy2/ProtocolLib/wiki/PacketContainer)
 
 ## Odds and Ends
 * Every packet can be cancelled with `event.setCancelled(true)` (that doesn't mean you _should_, but you _can_)
