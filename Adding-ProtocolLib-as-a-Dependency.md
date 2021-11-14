@@ -23,11 +23,11 @@ Maven and Gradle _should_ download the JavaDocs. If not, you can find them here:
 **Gradle**
 ```groovy
 repositories {
-    maven { url "https://repo.dmulloy2.net/nexus/repository/public/" }
+    maven { url "https://repo.dmulloy2.net/repository/public/" }
 }
 
 dependencies {
-    compileOnly group: "com.comphenix.protocol", name: "ProtocolLib", version: "4.7.0-SNAPSHOT";
+    compileOnly group: "com.comphenix.protocol", name: "ProtocolLib", version: "4.7.0";
 }
 ```
 
