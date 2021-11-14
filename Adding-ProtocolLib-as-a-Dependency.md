@@ -7,7 +7,7 @@ Maven and Gradle _should_ download the JavaDocs. If not, you can find them here:
 <repositories>
   <repository>
     <id>dmulloy2-repo</id>
-    <url>https://repo.dmulloy2.net/nexus/repository/public/</url>
+    <url>https://repo.dmulloy2.net/repository/public/</url>
   </repository>
 </repositories>
 
@@ -15,7 +15,7 @@ Maven and Gradle _should_ download the JavaDocs. If not, you can find them here:
   <dependency>
     <groupId>com.comphenix.protocol</groupId>
     <artifactId>ProtocolLib</artifactId>
-    <version>4.7.0-SNAPSHOT</version>
+    <version>4.7.0</version>
   </dependency>
 </dependencies>
 ```
